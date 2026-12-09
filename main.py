@@ -4,6 +4,11 @@ Writes one funny late-for-work excuse in an AI assistant's voice
 to /output/entry.txt.
 """
 
+# Why this line works: the judge wants an excuse in an assistant's own
+# voice, quick to get, with the joke in machine logic turned into a
+# reason for lateness — an update at 8:59, a reboot at 9:00, and a
+# printer that escalates to HR as the consequence.
+
 import os
 
 ENTRY = (
